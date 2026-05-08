@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Топ ПК-ігор з рейтингом</title>
+    <link rel="preconnect" href="https://cdn.cloudflare.steamstatic.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="На головну">
+        <span class="brand-mark">PC</span>
+        <span>GameRank</span>
+      </a>
+      <nav class="nav" aria-label="Навігація">
+        <a href="#games">Ігри</a>
+        <a href="#ratings">Рейтинг</a>
+        <a href="#about">Джерела</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Добірка популярних ПК-релізів</p>
+          <h1 id="hero-title">Найпопулярніші ПК-ігри з рейтингом</h1>
+          <p>
+            Список поєднує поточну популярність у Steam, жанр, оцінку гравців і
+            швидку підказку, кому гра зайде найкраще.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#games">Дивитися топ</a>
+            <a class="secondary-action" href="#ratings">Порівняти оцінки</a>
+          </div>
+        </div>
+        <div class="hero-stack" aria-label="Виділені ігри">
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
+            alt="Counter-Strike 2"
+          />
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
+            alt="Baldur's Gate 3"
+          />
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+            alt="Elden Ring"
+          />
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Фільтри каталогу">
+        <label class="search">
+          <span>Пошук</span>
+          <input id="searchInput" type="search" placeholder="Назва або жанр" />
+        </label>
+        <label class="select">
+          <span>Жанр</span>
+          <select id="genreFilter">
+            <option value="all">Усі жанри</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>Сортування</span>
+          <select id="sortSelect">
+            <option value="popularity">За популярністю</option>
+            <option value="rating">За рейтингом</option>
+            <option value="year">За роком</option>
+          </select>
+        </label>
+      </section>
+
+      <section id="games" class="games-section" aria-labelledby="games-title">
+        <div class="section-heading">
+          <p class="eyebrow">Каталог</p>
+          <h2 id="games-title">Топ ігор</h2>
+        </div>
+        <div id="gamesGrid" class="games-grid"></div>
+      </section>
+
+      <section id="ratings" class="ratings-section" aria-labelledby="ratings-title">
+        <div>
+          <p class="eyebrow">Порівняння</p>
+          <h2 id="ratings-title">Рейтинг за оцінками</h2>
+        </div>
+        <div id="ratingsList" class="ratings-list"></div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow">Примітка</p>
+          <h2 id="about-title">Як складено список</h2>
+        </div>
+        <p>
+          Популярність орієнтована на відкриту статистику Steam за активністю
+          гравців, а оцінка подана у форматі 10-бальної шкали для швидкого
+          порівняння. Дані варто сприймати як зручну вітрину, бо онлайн і
+          користувацькі оцінки постійно змінюються.
+        </p>
+        <a href="https://store.steampowered.com/stats/" target="_blank" rel="noreferrer">
+          Steam Game and Player Statistics
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>GameRank · ПК-ігри, рейтинги та швидкий вибір для вечора.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
